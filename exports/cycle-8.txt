@@ -1,4 +1,4 @@
-Training log export — generated 2026-11-27
+Training log export — generated 2026-11-30
 
 2026-08-25 — Hypertrophy — push/pull + core [completed]
   Bench press: ✓ 40kg x8, ✓ 40kg x12, ✓ 40kg x12
@@ -417,3 +417,7 @@ No reps, distance: 20m
     Exercise note: Other hanging abs
   Neck training: done
   Notes: Did this on Wednesday rather than Friday 
+
+2026-11-28 — Active recovery [missed]
+
+2026-11-29 — Yoga & mobility [missed]
