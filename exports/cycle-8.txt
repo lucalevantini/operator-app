@@ -1,4 +1,4 @@
-Training log export — generated 2026-12-01
+Training log export — generated 2026-12-02
 
 2026-08-25 — Hypertrophy — push/pull + core [completed]
   Bench press: ✓ 40kg x8, ✓ 40kg x12, ✓ 40kg x12
@@ -429,3 +429,5 @@ No reps, distance: 20m
   Dip: ✓ 8, ✓ 8, ✓ 8
   Hollow body hold: ✓ 30
     Exercise note: Add a plank to this, double duration
+
+2026-12-01 — Hypertrophy — upper pull [missed]
