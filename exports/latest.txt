@@ -1,4 +1,4 @@
-Training log export — generated 2026-12-02
+Training log export — generated 2026-12-03
 
 2026-08-25 — Hypertrophy — push/pull + core [completed]
   Bench press: ✓ 40kg x8, ✓ 40kg x12, ✓ 40kg x12
@@ -430,4 +430,15 @@ No reps, distance: 20m
   Hollow body hold: ✓ 30
     Exercise note: Add a plank to this, double duration
 
-2026-12-01 — Hypertrophy — upper pull [missed]
+2026-12-01 — Hypertrophy — upper pull [completed]
+  Pull-up, wide grip: ✓ 6, ✓ 6, ✓ 6
+  Hanging leg raise: ✓ 8, ✓ 8, ✓ 8
+  Dumbbell shrug: ✓ 28kg x8, ✓ 28kg x8, ✓ 28kg x8
+  Single-arm DB row: ✓ 26kg x8, ✓ 26kg x8, ✓ 26kg x8
+  EZ bar curl: ✓ 20kg x6, ✓ 20kg x6, ✓ 20kg x6
+  Spider curl: ✓ 10kg x10, ✓ 10kg x10, ✓ 10kg x10
+  Cable row: ✓ 50kg x10, ✓ 50kg x10, ✓ 50kg x10
+  Rear delt cable fly: ✓ 2.5kg x12, ✓ 2.5kg x12, ✓ 2.5kg x12
+    Exercise note: Time banner should appear if I’m working out on a day which isn’t today as well
+
+2026-12-02 — Interval → tempo run [missed]
