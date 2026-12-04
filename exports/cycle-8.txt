@@ -1,4 +1,4 @@
-Training log export — generated 2026-12-03
+Training log export — generated 2026-12-04
 
 2026-08-25 — Hypertrophy — push/pull + core [completed]
   Bench press: ✓ 40kg x8, ✓ 40kg x12, ✓ 40kg x12
@@ -442,3 +442,17 @@ No reps, distance: 20m
     Exercise note: Time banner should appear if I’m working out on a day which isn’t today as well
 
 2026-12-02 — Interval → tempo run [missed]
+
+2026-12-03 — Hypertrophy — push focus [completed]
+  Incline barbell press: ✓ 60kg x8, ✓ 60kg x8, ✓ 60kg x4
+    Exercise note: If I can do 1 set of reps with that weight, have that weight be the standard objective with those reps, for every set, then if I can’t, I will do less reps at the last sets
+  Flat dumbbell press: ✓ 24kg x8, ✓ 24kg x8, ✓ 6
+  Lateral raise: ✓ 12, ✓ 12, ✓ 10
+  Push-up, feet elevated: ✓ 10, ✓ 10, ✓ 10
+  Arnold press: ✓ 12kg x8, ✓ 6
+    Exercise note: Add a third set, I did 8 reps with 10kg
+  Neck training: done
+    Exercise note: Just doing yes no maybes always- add other stuff from June next year
+  Crunch, variation of choice: ✓ 20, ✓ 20
+  Copenhagen plank: ✓ 
+    Exercise note: Did lateral plank 
