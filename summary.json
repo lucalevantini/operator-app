@@ -1,12 +1,13 @@
 {
  "id": "cycle8",
- "title": "Cycle 8 update",
+ "title": "Cycle 9 update",
  "bullets": [
-  "Trap bar deadlift up to 82.5kg plates, incline barbell press 52.5kg, EZ curl 17.5kg plates, DB shrug 24kg, pull-ups 6 reps",
-  "Bench now 60kg x8, row 50kg x8, incline DB 18kg, Meadows 20kg plates, flat DB 24kg x8, lunges and single-leg RDL 16kg, tricep dips 20 reps",
-  "Back squat held at 80kg until all 4x3 are clean, Arnold press eased to 12kg x8 for the left elbow",
-  "Exercise order fixed on full-body and pull days, spider curl added, cable row now normal or close grip, Copenhagen plank replaces side plank",
-  "Lower day: Bulgarian split squat, farmer carry (meters) and calf raise are now a 3 set superset, plus extra abs work",
-  "New: timer banner at the top (total time left, rest right), and neck, plank and note exercises turn green when ticked"
+  "Progressed: bench 62.5kg, barbell row 52.5kg, kettlebell swing 26kg, hanging leg raise 9 reps",
+  "Incline barbell press now 60kg x8 on every set, since you hit it. Arnold press gets a third set",
+  "Neck training is yes, no, maybe only until June 2027. Walking lunge is forward only, 6 each leg",
+  "Circuit A uses one 20kg kettlebell for everything with Russian twists for abs. Plank added after the hollow hold at double the time",
+  "Held because of misses: incline DB press, Meadows row, trap bar deadlift (90kg x3 vs 82.5kg x5), OHP, shrug, rows, curls, lateral raise, push-ups, goblet squat, front squat",
+  "Timer banner now shows on past days too. A lock screen timer is not possible in a web app",
+  "Questions: was the Australian row and lateral plank a one-off swap or permanent? Same for Other hanging abs instead of windshield wipers"
  ]
 }

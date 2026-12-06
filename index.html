@@ -163,7 +163,7 @@ const PLAN = [
   focus:"Anaerobic threshold, work capacity — lighter circuit this cycle, not max-effort",
   warmup:["Chain mobility flow (ankles, hips, spine, shoulders) — 1 min","Jumping jack — 30 reps","Hip flexor mobility — 10 each side"],
   main:[
-    {id:"circuit-a", name:"Circuit block A — 5 rounds", sets:1, reps:1, unit:"note", rest:60, notes:"10 reps each: KB swing @20kg, goblet squat (KB) @20kg, push-up, around-the-world @10kg DB, DB sit-up @10kg"},
+    {id:"circuit-a", name:"Circuit block A — 5 rounds", sets:1, reps:1, unit:"note", rest:60, notes:"10 reps each, all with the same 20kg kettlebell: KB swing, goblet squat, push-up, around-the-world, Russian twist (abs, 20kg KB)"},
     {id:"circuit-b", name:"Circuit block B — 2 rounds", sets:1, reps:1, unit:"note", rest:90, notes:"10 kettlebell swing @16kg, 10 push-up (knee variation OK), 10 goblet squat @16kg"},
     {id:"circuit-c", name:"Circuit block C — 2 rounds", sets:1, reps:1, unit:"note", rest:60, notes:"8 burpees, 5 box jumps (sub-max, soft landing)"},
     {id:"circuit-d-optional", name:"Optional: rowing / med ball intervals", sets:1, reps:1, unit:"note", rest:90, notes:"4x250m rowing erg, hard effort — or swap in medicine ball slams (10-15 reps) between rounds if you'd rather use those"},
@@ -175,8 +175,8 @@ const PLAN = [
   focus:"Chest/back split work, arms, core volume",
   warmup:["Chain mobility flow (ankles, hips, spine, shoulders) — 1 min","Jumping jack — 30 reps","Band pull-apart — 15 reps","Shoulder CARs — 5 each","Thoracic opening (arm sweep) — 8 each side","Inverted row (barbell in a rack or sturdy edge) — 10 reps","Push-up — 10 reps, activation"],
   main:[
-    {id:"bench-press", name:"Bench press", sets:3, reps:8, load:60, equipment:"barbell", rest:90, notes:"", unit:"load"},
-    {id:"barbell-row", name:"Barbell row", sets:3, reps:8, load:50, equipment:"barbell", rest:90, notes:"", unit:"load"},
+    {id:"bench-press", name:"Bench press", sets:3, reps:8, load:62.5, equipment:"barbell", rest:90, notes:"", unit:"load"},
+    {id:"barbell-row", name:"Barbell row", sets:3, reps:8, load:52.5, equipment:"barbell", rest:90, notes:"", unit:"load"},
     {id:"incline-db-press", name:"Incline dumbbell press", sets:3, reps:12, load:18, equipment:"dumbbell", rest:90, notes:"Swapped in for incline fly", unit:"load", superset:"B"},
     {id:"meadows-row", name:"Meadows row", sets:3, reps:8, load:20, equipment:"barbell", rest:90, notes:"Plate-loaded landmine row, each arm separately. Plates only, excludes bar/sleeve", unit:"load", superset:"B"},
     {id:"cable-crossover", name:"Cable crossover", sets:3, reps:12, load:7.5, equipment:"cable", rest:45, notes:"Each side, squeeze at peak", unit:"load"},
@@ -204,7 +204,7 @@ const PLAN = [
     {id:"front-squat", name:"Front squat", sets:3, reps:8, load:50, equipment:"barbell", rest:90, notes:"Upright torso", unit:"load"},
     {id:"goblet-squat", name:"Goblet squat", sets:3, reps:15, load:24, equipment:"kettlebell", rest:75, notes:"Non-machine alternative to leg press", unit:"load"},
     {id:"nordic-curl", name:"Nordic hamstring curl", sets:2, reps:5, equipment:"bodyweight", rest:90, notes:"Eccentric-only", unit:"load", alternatives:["Slider hamstring curl","Single-leg RDL, bodyweight only"]},
-    {id:"walking-lunge", name:"Walking lunge", sets:3, reps:12, load:16, equipment:"dumbbell", rest:60, notes:"20m strip, alternate forward and reverse", unit:"load"},
+    {id:"walking-lunge", name:"Walking lunge", sets:3, reps:12, load:16, equipment:"dumbbell", rest:60, notes:"Forward only: 6 each leg, 12 reps total per set", unit:"load"},
     {id:"single-leg-rdl", name:"Single-leg RDL", sets:3, reps:10, load:16, equipment:"dumbbell", rest:60, notes:"Single DB, keep hips square and spine neutral. Lower back tightened here before, drop load if it does again", unit:"load"},
     {id:"calf-raise-standing-b", name:"Bodyweight calf raise", sets:3, reps:20, equipment:"bodyweight", rest:45, notes:"Standing, slow eccentric, full stretch and pause at top — blood flow and form for walking/running", unit:"load", alternatives:["Seated calf raise (if machine available)","Single-leg calf raise"]},
     {id:"crunch-a", name:"Crunch", sets:2, reps:15, equipment:"bodyweight", rest:30, notes:"Ab-focused, controlled", unit:"load"},
@@ -221,7 +221,7 @@ const PLAN = [
     {id:"ohp", name:"Overhead press", sets:2, reps:6, load:32.5, equipment:"barbell", rest:90, notes:"Strict, technique focus over load. Optional: 2 extra heavy sets of 2 reps after the main sets", unit:"load"},
     {id:"face-pull-b", name:"Face pull", sets:2, reps:15, load:12.5, equipment:"cable", rest:45, notes:"Rope attachment, shoulder health", unit:"load"},
     {id:"fatgrip-hold", name:"Fat grip deadlift hold", sets:2, reps:1, load:45, equipment:"barbell", rest:45, notes:"Grip endurance", unit:"time", timeTarget:20},
-    {id:"neck-isometric-a", name:"Neck training", sets:1, reps:1, unit:"note", rest:0, notes:"6-way isometric holds with manual hand resistance, then rotation cycles (yes, no, maybe) to failure, then neck bridges front and back. No weights or harnesses"},
+    {id:"neck-isometric-a", name:"Neck training", sets:1, reps:1, unit:"note", rest:0, notes:"Rotation cycles only: yes, no, maybe, to failure. No weights or harnesses. Isometrics and bridges come back from June 2027"},
     {id:"windshield-wipers", name:"Windshield wipers", sets:2, reps:12, equipment:"bodyweight", rest:30, notes:"Core, controlled, using the same bar as the pull-up", unit:"load", alternatives:["Lying leg raise","Knee-to-elbow crunch"]}
   ],
   cooldown:["Chest stretch (wall), each angle","Pigeon stretch, each side","Deep squat hold","Lying lateral opening stretch (open book), each side","Lat stretch (overhead bar hang)","Cross-body shoulder stretch, each side","Wrist flexor/extensor stretch, each side","Neck stretch, 4 directions","L-sit against wall — 2 min, decompress spine and open chest"] },
@@ -259,11 +259,12 @@ const PLAN = [
   focus:"Power transfer, full-body coordination — technical lifts substituted for a safer re-entry",
   warmup:["Chain mobility flow (ankles, hips, spine, shoulders) — 1 min","Romanian deadlift (barbell) — 10 reps, activate posterior chain","Overhead squat (PVC/empty bar) — 10 reps, mobility check","Hip circle — 10 each","Jumping jack — 30 reps"],
   main:[
-    {id:"kb-swing", name:"Kettlebell swing", sets:4, reps:10, load:24, equipment:"kettlebell", rest:90, notes:"Substitute for power clean this cycle, hip-hinge power without the catch", unit:"load"},
+    {id:"kb-swing", name:"Kettlebell swing", sets:4, reps:10, load:26, equipment:"kettlebell", rest:90, notes:"Substitute for power clean this cycle, hip-hinge power without the catch", unit:"load"},
     {id:"trap-bar-dl", name:"Trap bar deadlift", sets:3, reps:5, load:82.5, equipment:"barbell", rest:150, notes:"Plates only, trap bar weight not counted. Neutral spine, controlled", unit:"load"},
     {id:"dip-a", name:"Dip", sets:3, reps:8, equipment:"bodyweight", rest:75, notes:"Bodyweight, or add a 10kg belt for 3x5 when you want it heavier", unit:"load", alternatives:["Bench dip (feet on floor)","Close-grip push-up"]},
     {id:"db-push-press", name:"Dumbbell push press", sets:3, reps:6, load:16, equipment:"dumbbell", rest:90, notes:"One DB in each hand, even weights", unit:"load"},
-    {id:"hollow-hold-a", name:"Hollow body hold", sets:2, reps:1, equipment:"bodyweight", rest:30, notes:"Core", unit:"time", timeTarget:25, alternatives:["Plank","Dead bug"]}
+    {id:"hollow-hold-a", name:"Hollow body hold", sets:2, reps:1, equipment:"bodyweight", rest:30, notes:"Core", unit:"time", timeTarget:25, alternatives:["Plank","Dead bug"]},
+    {id:"plank-b", name:"Plank", sets:2, reps:1, equipment:"bodyweight", rest:30, notes:"Core, neutral spine. Double the hollow hold time", unit:"time", timeTarget:50, alternatives:["Dead bug","Side plank, each side"]}
   ],
   cooldown:["Hip flexor stretch, each side","Pigeon stretch, each side","Deep squat hold","Lying lateral opening stretch (open book), each side","Thoracic foam roller","Hamstring stretch (wall), each side","L-sit against wall — 2 min, decompress spine and open chest"] },
 
@@ -272,14 +273,14 @@ const PLAN = [
   warmup:["Chain mobility flow (ankles, hips, spine, shoulders) — 1 min","Dead hang — 30s","Scapular pull-up — 10 reps","Band external rotation — 15 each","Thoracic rotation (seated) — 10 each"],
   main:[
     {id:"pullup-wide", name:"Pull-up, wide grip", sets:3, reps:6, equipment:"bodyweight", rest:90, notes:"Use a band or box assist if needed — leave 2 reps in tank", unit:"load", alternatives:["Band-assisted pull-up","Chin-up"]},
-    {id:"hanging-leg-raise", name:"Hanging leg raise", sets:3, reps:8, equipment:"bodyweight", rest:45, notes:"Core, controlled", unit:"load", alternatives:["Lying leg raise","Knee raise (bent knees)"]},
+    {id:"hanging-leg-raise", name:"Hanging leg raise", sets:3, reps:9, equipment:"bodyweight", rest:45, notes:"Core, controlled", unit:"load", alternatives:["Lying leg raise","Knee raise (bent knees)"]},
     {id:"db-shrug", name:"Dumbbell shrug", sets:3, reps:8, load:24, equipment:"dumbbell", rest:45, notes:"One DB in each hand", unit:"load"},
     {id:"single-arm-db-row", name:"Single-arm DB row", sets:3, reps:12, load:20, equipment:"dumbbell", rest:60, notes:"Full rotation", unit:"load"},
     {id:"ez-curl-b", name:"EZ bar curl", sets:3, reps:8, load:17.5, equipment:"barbell", rest:45, notes:"Standing EZ curl, plates only, excludes bar. Never preacher", unit:"load"},
     {id:"spider-curl", name:"Spider curl", sets:3, reps:10, load:10, equipment:"dumbbell", rest:60, notes:"One DB in each hand", unit:"load"},
     {id:"reardelt-fly", name:"Rear delt cable fly", sets:3, reps:12, load:2.5, equipment:"cable", rest:45, notes:"Slow", unit:"load"},
     {id:"cable-row-wide", name:"Cable row", sets:3, reps:10, load:50, equipment:"cable", rest:75, notes:"Normal or close grip, chest to pad", unit:"load"},
-    {id:"neck-isometric-b", name:"Neck training", sets:1, reps:1, unit:"note", rest:0, notes:"6-way isometric holds with manual hand resistance, then rotation cycles (yes, no, maybe) to failure, then neck bridges front and back. No weights or harnesses"}
+    {id:"neck-isometric-b", name:"Neck training", sets:1, reps:1, unit:"note", rest:0, notes:"Rotation cycles only: yes, no, maybe, to failure. No weights or harnesses. Isometrics and bridges come back from June 2027"}
   ],
   cooldown:["Lat hang stretch, each arm","Pigeon stretch, each side","Deep squat hold","Lying lateral opening stretch (open book), each side","Cross-body shoulder stretch, each side","Bicep wall stretch, each side","Neck lateral stretch, each side","Wall stretch (forearm), each side","L-sit against wall — 2 min, decompress spine and open chest"] },
 
@@ -297,13 +298,13 @@ const PLAN = [
   focus:"Chest, shoulders, triceps, serratus, neck",
   warmup:["Chain mobility flow (ankles, hips, spine, shoulders) — 1 min","Bike erg — 3 min, easy, warm joints","Band pull-apart — 15 reps","Shoulder CARs — 5 each, slow controlled","Thoracic opening (arm sweep) — 8 each side","Pike push-up — 10 reps"],
   main:[
-    {id:"incline-bb-press", name:"Incline barbell press", sets:3, reps:8, load:52.5, equipment:"barbell", rest:75, notes:"3-1-1 tempo", unit:"load"},
+    {id:"incline-bb-press", name:"Incline barbell press", sets:3, reps:8, load:60, equipment:"barbell", rest:75, notes:"3-1-1 tempo. 60kg x8 is the target for every set; if the last sets fall short, fewer reps is fine", unit:"load"},
     {id:"flat-db-press", name:"Flat dumbbell press", sets:3, reps:8, load:24, equipment:"dumbbell", rest:75, notes:"Full stretch at bottom", unit:"load"},
     {id:"pushup-elevated-b", name:"Push-up, feet elevated", sets:3, reps:15, equipment:"bodyweight", rest:45, notes:"Serratus + chest, bodyweight", unit:"load", alternatives:["Standard push-up","Wide-grip push-up"]},
     {id:"lateral-raise", name:"Lateral raise", sets:3, reps:15, load:6, equipment:"dumbbell", rest:45, notes:"No shrugging", unit:"load"},
-    {id:"arnold-press", name:"Arnold press", sets:2, reps:8, load:12, equipment:"dumbbell", rest:75, notes:"Full rotation. Left elbow tendon: stop the set if it flares", unit:"load"},
+    {id:"arnold-press", name:"Arnold press", sets:3, reps:8, load:12, equipment:"dumbbell", rest:75, notes:"Full rotation. 3 sets. Left elbow tendon: drop to 10kg or stop the set if it flares", unit:"load"},
     {id:"tricep-dip-bench", name:"Tricep dip (bench)", sets:3, reps:20, equipment:"bodyweight", rest:45, notes:"Feet extended for more load if easy. Ease off or switch to Diamond push-up if elbow discomfort", unit:"load", alternatives:["Diamond push-up","Close-grip push-up"]},
-    {id:"neck-isometric-c", name:"Neck training", sets:1, reps:1, unit:"note", rest:0, notes:"6-way isometric holds with manual hand resistance, then rotation cycles (yes, no, maybe) to failure, then neck bridges front and back. No weights or harnesses"},
+    {id:"neck-isometric-c", name:"Neck training", sets:1, reps:1, unit:"note", rest:0, notes:"Rotation cycles only: yes, no, maybe, to failure. No weights or harnesses. Isometrics and bridges come back from June 2027"},
     {id:"crunch-b", name:"Crunch, variation of choice", sets:2, reps:20, equipment:"bodyweight", rest:30, notes:"Core", unit:"load"},
     {id:"side-plank-a", name:"Copenhagen plank", sets:2, reps:1, equipment:"bodyweight", rest:30, notes:"Each side", unit:"time", timeTarget:30}
   ],
@@ -1308,7 +1309,7 @@ function fmtT(sec){ sec=Math.max(0,Math.round(sec)); return Math.floor(sec/60)+"
 function timerTick(){
   const bar = document.getElementById("timerBar"); if(!bar) return;
   const day = (typeof currentDay==="function") ? currentDay() : null;
-  const on = tmr.start && tmr.date===state.viewDate && state.viewDate===todayISO() && state.viewMode==="plan";
+  const on = tmr.start && tmr.date===state.viewDate && state.viewMode==="plan";
   if(!on){ bar.style.display="none"; return; }
   bar.style.display="flex";
   const left = (tmr.restEnd - Date.now())/1000;
@@ -1316,7 +1317,7 @@ function timerTick(){
 }
 function timerOnTick(exId){
   try{
-    if(state.viewDate!==todayISO() || state.viewMode!=="plan") return;
+    if(state.viewMode!=="plan") return;
     if(tmr.date!==state.viewDate || !tmr.start){ tmr.date=state.viewDate; tmr.start=Date.now(); }
     const day = currentDay(); let rest = 0;
     if(Array.isArray(day.main)){ const ex = day.main.find(e=>e.id===exId); if(ex && ex.rest) rest = ex.rest; }
