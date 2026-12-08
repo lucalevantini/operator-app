@@ -1,4 +1,4 @@
-Training log export — generated 2026-12-04
+Training log export — generated 2026-12-08
 
 2026-08-25 — Hypertrophy — push/pull + core [completed]
   Bench press: ✓ 40kg x8, ✓ 40kg x12, ✓ 40kg x12
@@ -456,3 +456,20 @@ No reps, distance: 20m
   Crunch, variation of choice: ✓ 20, ✓ 20
   Copenhagen plank: ✓ 
     Exercise note: Did lateral plank 
+
+2026-12-04 — Lower body power + core [completed]
+  Warmup note (Chain mobility flow (ankles, hips, spine, shoulders) — 1 min): Remember: time banner bigger, keep there where scrolling, total starts from when I open app on the day, rest after I tick off any set
+  Back squat: ✓ 80kg x3, ✓ 80kg x3, ✓ 80kg x3, ✓ 80kg x3
+    Exercise note: Feel a light twitch above left knee - muscular 
+  Romanian deadlift: ✓ 70kg x6, ✓ 70kg x6, ✓ 70kg x6
+  Bulgarian split squat: ✓ 18kg x8, ✓ 18kg x8, ✓ 18kg x8
+  Farmer carry: ✓ 20kg x20, ✓ 20kg x20, ✓ 20kg x20
+    Exercise note: Same weight and distance, but one arm at a time, to work on countering balance
+  Standing calf raise: ✓ 20, ✓ 20, ✓ 20
+    Exercise note: Did superset of this with 3 sets, 10 reps, 20kg, back extension
+
+2026-12-05 — Active recovery [missed]
+
+2026-12-06 — Yoga & mobility (extended) [missed]
+
+2026-12-07 — Full-body conditioning [missed]
