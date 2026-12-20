@@ -1,13 +1,12 @@
 {
- "id": "cycle8-end",
- "title": "Cycle 9 update",
+ "id": "cycle9",
+ "title": "Cycle 10 update",
  "bullets": [
-  "Progressed: bench 62.5kg, barbell row 52.5kg, kettlebell swing 26kg, hanging leg raise 9 reps",
-  "Incline barbell press now 60kg x8 on every set, since you hit it. Arnold press gets a third set",
-  "Neck training is yes, no, maybe only until June 2027. Walking lunge is forward only, 6 each leg",
-  "Circuit A uses one 20kg kettlebell for everything with Russian twists for abs. Plank added after the hollow hold at double the time",
-  "Held because of misses: incline DB press, Meadows row, trap bar deadlift (90kg x3 vs 82.5kg x5), OHP, shrug, rows, curls, lateral raise, push-ups, goblet squat, front squat",
-  "Timer banner now shows on past days too. A lock screen timer is not possible in a web app",
-  "Questions: was the Australian row and lateral plank a one-off swap or permanent? Same for Other hanging abs instead of windshield wipers"
+  "No progression this time: cycle 9 (Dec 7 to Dec 20) has no completed sessions logged, only the light 45 min alternate workout on Dec 8",
+  "All loads, reps and sets stay exactly as in cycle 9, since nothing was hit three times",
+  "No new exercise, warmup, cooldown or session notes came in, so there were no swaps or removals to apply",
+  "Sauna, cold plunge, the 90 min gym cap and the no equipment fallback are unchanged",
+  "Questions still open from last time: was the Australian row and lateral plank a one-off or permanent? Same for Other hanging abs instead of windshield wipers",
+  "If you were away or unwell, say so in a session note and I will keep the plan light for a restart"
  ]
 }
