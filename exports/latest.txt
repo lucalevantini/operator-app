@@ -1,4 +1,4 @@
-Training log export — generated 2026-12-21
+Training log export — generated 2026-12-22
 
 2026-08-25 — Hypertrophy — push/pull + core [completed]
   Bench press: ✓ 40kg x8, ✓ 40kg x12, ✓ 40kg x12
@@ -500,3 +500,7 @@ No reps, distance: 20m
 2026-12-19 — Active recovery [missed]
 
 2026-12-20 — Yoga & mobility (extended) [missed]
+
+2026-12-21 — Full-body conditioning [completed]
+  Circuit block A — 5 rounds: done
+  Notes: Did only 30 mins
